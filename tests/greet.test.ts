@@ -6,5 +6,5 @@ test("greets someone by name", () => {
 });
 
 test("greets a stranger when the name is blank", () => {
-    expect(greet("")).toBe("Hello, stranger!");
+  expect(greet("")).toBe("Hello, stranger!");
 });
